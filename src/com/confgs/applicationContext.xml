@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+	
+	<bean id="shopcart" class="com.sBeans.ShopingCart">
+		<constructor-arg name="cardId" value="CART-8821"></constructor-arg>
+		<constructor-arg name="pmgwt" ref="paymentway"></constructor-arg>
+		<property name="discountpercentage" value="12.0"></property>
+	</bean>
+	<bean id="paymentway" class="com.sBeans.PaymentGateWay">
+		<property name="providerName" value="PhonePe"></property>
+	</bean>
+</beans>
